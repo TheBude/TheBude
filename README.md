@@ -11,6 +11,7 @@ O'zbekiston Milliy Universiteti "Kompyuter ilmlari va dasturlash texnologiyalari
 - 🎓 **Ta'lim:** O'zbekiston Milliy Universiteti — Kompyuter ilmlari va dasturlash texnologiyalari.
 - 📜 **Sertifikat va Tayyorgarlik:** Mohirdev platformasining *Tizim administratorligi*, *.NET* va *PostgreSQL* kurslari bitiruvchisi.
 - 💼 **Ish tajribasi:**
+-  📃 **Samarqand davlat universiteti** - Dasturchi Mutaxassis | *2026.10 - hozirgi kungacha*
   - 🛠 **Corporation Solutions (Finlandiya qo'shma korxonasi)** — Software Engineer (.NET Dasturchi) | *2025.11 - 2026.03*
   - 📈 **Numa** — Marketolog va Texnik mutaxassis | *2023.09 - 2024.03*
 - ⚡ **Qiziqishlarim:** Tizimlar me'morchiligi (Architecture), Clean Code, DevOps va yangi texnologiyalarni o'rganish.
